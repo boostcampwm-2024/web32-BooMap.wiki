@@ -1,0 +1,1 @@
+# 🗺️ BooMap Wiki

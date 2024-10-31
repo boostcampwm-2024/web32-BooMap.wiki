@@ -8,3 +8,5 @@
 ----
 
 ### 📚 [데일리 스크럼](https://github.com/boostcampwm-2024/web32-BooMap/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
+
+### 📚 [멘토링 기록](https://github.com/boostcampwm-2024/web32-BooMap/wiki/%EB%A9%98%ED%86%A0%EB%A7%81-%EA%B8%B0%EB%A1%9D)

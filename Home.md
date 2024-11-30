@@ -19,3 +19,7 @@ Boomap을 통해서
 
 ### 🔗 Links
 
+### Architecture
+<img width="500" alt="스크린샷 2024-12-01 오전 2 45 33" src="https://github.com/user-attachments/assets/607c3550-37b7-4935-a4e4-60a6a5613de1">
+
+

@@ -1,9 +1,7 @@
 # 🗺️ BooMap의 이야기들
 
-
-### 🧠 [그라운드 룰](https://github.com/boostcampwm-2024/web32-BooMap/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
-
-### 🧠 [협업 전략](https://github.com/boostcampwm-2024/web32-BooMap/wiki/%ED%98%91%EC%97%85-%EC%A0%84%EB%9E%B5)
+### [![BOOMAP](https://img.shields.io/badge/BOOMAP-0A84FF?style=for-the-badge&logo=googlegemini&logoColor=white)](https://boomap.site)
+### [![TEAM NOTION](https://img.shields.io/badge/TEAM%20NOTION-0078D7?style=for-the-badge&logo=notion&logoColor=white)](https://luxurious-share-af6.notion.site/BOOMAP-1287725fa9ac80dd87d9c5fbad711b3d?pvs=4)
 
 ----
 ### 기술적 도전들 🔥
@@ -38,6 +36,8 @@
 - 🕒 [대시보드야 좀 늦게 나와](https://luxurious-share-af6.notion.site/14e7725fa9ac8070aff8cd82157ca616?pvs=4)
 
 ### 💾 기타 아카이브
+- 🧠 [그라운드 룰](https://github.com/boostcampwm-2024/web32-BooMap/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
+- 🧠 [협업 전략](https://github.com/boostcampwm-2024/web32-BooMap/wiki/%ED%98%91%EC%97%85-%EC%A0%84%EB%9E%B5)
 - 📄 [Figma](https://www.figma.com/design/INWr8TnEOtAcwV7qahNmT3/Boomap?node-id=0-1&node-type=canvas&t=2QxAHKOIlvAqiRTH-0)
 - 📄 [6주간의 회의록](https://luxurious-share-af6.notion.site/1337725fa9ac80709774ce580b1c6549?pvs=74)
 - 📄 [데일리 스크럼](https://luxurious-share-af6.notion.site/1337725fa9ac80ba8e22f26ac8073223)

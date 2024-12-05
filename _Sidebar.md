@@ -1,7 +1,7 @@
 # 🗺️ BooMap의 이야기들
 
-### [BOOMAP](https://boomap.site)
-### [TEAM NOTION](https://luxurious-share-af6.notion.site/BOOMAP-1287725fa9ac80dd87d9c5fbad711b3d?pvs=4)
+### [BOOMAP 바로가기](https://boomap.site)
+### [TEAM NOTION 바로가기](https://luxurious-share-af6.notion.site/BOOMAP-1287725fa9ac80dd87d9c5fbad711b3d?pvs=4)
 
 ----
 ### 기술적 도전들 🔥

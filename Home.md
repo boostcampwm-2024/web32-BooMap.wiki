@@ -67,8 +67,8 @@ Boomap을 통해서
 | 🌐 socket.io를 선정한 이유 | **`FE`** **`BE`** **`실시간`** |
 | 🔄 소켓 - api 서버를 분리한 이유 | **`BE` `아키텍처`** |
 | [🚀 사이트를 배포하는 방법](https://luxurious-share-af6.notion.site/0fdbf4395f344508a1f90fab3cdb3a2d) | **`BE`** **`아키텍처`** |
-| 🧩 canvas 데이터 구조 설계 | **`FE`** **`BE`** **`canvas`** |
-| 🗂️ 계층 데이터 구조를 DB에 저장하는 방법 | **`BE`** **`아키텍처`** |
+| [🧩 canvas 데이터 구조 설계](https://luxurious-share-af6.notion.site/11-05-ed138e2e603c40a2bd6bb614412ce389) | **`FE`** **`BE`** **`canvas`** |
+| [🗂️ 계층 데이터 구조를 DB에 저장하는 방법](https://luxurious-share-af6.notion.site/DB-13bbf0cde7d741ea825c19cff4dd6687) | **`BE`** **`아키텍처`** |
 
 <br>
 
@@ -89,7 +89,7 @@ Boomap을 통해서
 
   | keyword
 -- | --
-🛑 소켓 서버가 자꾸 다운되는 문제 해결하기 | **`BE` `예외처리`**
+[🛑 소켓 서버가 자꾸 다운되는 문제 해결하기](https://www.notion.so/a5e7baf6a5f24371a03468110275aba1) | **`BE` `예외처리`**
 🌀 이벤트 중복 등록으로 인한 문제 해결하기 | **`FE` `event handling`**
 🔎 이벤트 리스너가 의도치 않게 사라지는 현상 탐색하기 | **`FE` `디버깅` `io.off`**
 ⚠️ 소켓 에러 처리를 통한 사용자 경험 개선하기 | **`FE` `에러 핸들링`**

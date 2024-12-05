@@ -9,7 +9,12 @@ Boomap을 통해서
  - 시각화된 캔버스는 수정과 삭제까지 가능해요.
  - 만들어진 마인드맵을 팀원들과 손쉽게 공유하고, png로 내보내서 발표 자료에 활용할 수 있어요.
  
+<br>
+
 ----
+
+<br>
+
 
 ## 📂 주요 기능
 
@@ -42,6 +47,29 @@ Boomap을 통해서
 <br>
 <br>
 
+---
+
+<br>
+
+## 🛠️ 기술적 도전과 성장
+
+팀의 기술적 도전과 그 과정에서 발생한 트러블 슈팅 과정을 소개합니다.
+
+|  | keyword |
+| --- | --- |
+| [👨‍🎨 canvas를 사용한 이유](https://luxurious-share-af6.notion.site/1337725fa9ac8066826de63fa2eadf26?p=1337725fa9ac81e59f5ec6dd67b35c39&pm=s) | **`FE` `canvas`** |
+| [🖌️ konva-react를 선정한 이유](https://luxurious-share-af6.notion.site/1337725fa9ac80709774ce580b1c6549?p=90c601bc26fa42549c73c52db633421d&pm=s) | **`FE`** **`canvas`** |
+| 🌐 socket.io를 선정한 이유 | **`FE`** **`BE`** **`실시간`** |
+| 🔄 소켓 - api 서버를 분리한 이유 | **`BE` `아키텍처`** |
+| [🚀 사이트를 배포하는 방법](https://luxurious-share-af6.notion.site/0fdbf4395f344508a1f90fab3cdb3a2d) | **`BE`** **`아키텍처`** |
+| 🧩 canvas 데이터 구조 설계 | **`FE`** **`BE`** **`canvas`** |
+| 🗂️ 계층 데이터 구조를 DB에 저장하는 방법 | **`BE`** **`아키텍처`** |
+
+<br>
+
+---
+
+<br>
 
 ## 🧠TEAM 두뇌풀가동
 

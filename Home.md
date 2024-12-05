@@ -89,10 +89,10 @@ Boomap을 통해서
 
   | keyword
 -- | --
-[🛑 소켓 서버가 자꾸 다운되는 문제 해결하기](https://www.notion.so/a5e7baf6a5f24371a03468110275aba1) | **`BE` `예외처리`**
-🌀 이벤트 중복 등록으로 인한 문제 해결하기 | **`FE` `event handling`**
-🔎 이벤트 리스너가 의도치 않게 사라지는 현상 탐색하기 | **`FE` `디버깅` `io.off`**
-⚠️ 소켓 에러 처리를 통한 사용자 경험 개선하기 | **`FE` `에러 핸들링`**
+[🛑 소켓 서버가 자꾸 다운되는 문제 해결하기](https://luxurious-share-af6.notion.site/a5e7baf6a5f24371a03468110275aba1) | **`BE` `예외처리`**
+[🌀 이벤트 중복 등록으로 인한 문제 해결하기](https://luxurious-share-af6.notion.site/cb17937f9c05446e827aecd5fabb5df0) | **`FE` `event handling`**
+[🔎 이벤트 리스너가 의도치 않게 사라지는 현상 탐색하기](https://luxurious-share-af6.notion.site/event-listener-a0daaa3cc1e2400398d5ea5b9c4c887d) | **`FE` `디버깅` `io.off`**
+[⚠️ 소켓 에러 처리를 통한 사용자 경험 개선하기](https://luxurious-share-af6.notion.site/9b341889c275469e82447528a6b480a1) | **`FE` `에러 핸들링`**
 
 
 <!-- notionvc: afb3a777-e71c-4371-b7c4-101122c4dc5b -->

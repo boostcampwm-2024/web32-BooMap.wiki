@@ -31,7 +31,6 @@
 - 🔧 [소켓 에러 때려잡기](https://luxurious-share-af6.notion.site/cb17937f9c05446e827aecd5fabb5df0?pvs=4)
 - 🕰️ [historyState 에러 때려잡기](https://luxurious-share-af6.notion.site/historyState-9b2516f7d33f4ccab8dc600c45c1f846?pvs=4)
 - 📚 [실수한 김에 이벤트 버블링 다시 공부하기](https://luxurious-share-af6.notion.site/14a7725fa9ac8065b906fc9af6b94d1c?pvs=4)
-- 🖋️ [tiptap 라이브러리의 스타일이 늦게 적용됨...사실은](https://luxurious-share-af6.notion.site/tiptap-style-8aa203f6a67148999cfc1b3f7369da52?pvs=4)
 - ✂️ [tiptap 드래그한 요소가 취소되지 않는 현상](https://luxurious-share-af6.notion.site/tiptap-a7a4818fb7be413eab03b9493000429b?pvs=4)
 - 🕒 [대시보드야 좀 늦게 나와](https://luxurious-share-af6.notion.site/14e7725fa9ac8070aff8cd82157ca616?pvs=4)
 

@@ -83,6 +83,19 @@ Boomap을 통해서
 [🎯 마인드맵의 원을 따라가는 선 그리기](https://luxurious-share-af6.notion.site/1377725fa9ac80b1af7fe19ee08a1110) | **`FE` `좌표계산` `벡터`**
 [⏪ undo와 redo 기능 구현하기](https://luxurious-share-af6.notion.site/canvas-Ctrl-z-1cf4b1e309814aea859ea9b27e3ec82b) | **`FE` `단축키` `historyState`**
 
+<br>
+
+### 실시간 통신
+
+  | keyword
+-- | --
+🛑 소켓 서버가 자꾸 다운되는 문제 해결하기 | **`BE` `예외처리`**
+🌀 이벤트 중복 등록으로 인한 문제 해결하기 | **`FE` `event handling`**
+🔎 이벤트 리스너가 의도치 않게 사라지는 현상 탐색하기 | **`FE` `디버깅` `io.off`**
+⚠️ 소켓 에러 처리를 통한 사용자 경험 개선하기 | **`FE` `에러 핸들링`**
+
+
+<!-- notionvc: afb3a777-e71c-4371-b7c4-101122c4dc5b -->
 
 
 ---

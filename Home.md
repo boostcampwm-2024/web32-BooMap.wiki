@@ -108,9 +108,3 @@ Boomap을 통해서
 | <img src="https://i.imgur.com/zjvZ2sa.jpeg" width=100 height=100/> | <img src="https://i.imgur.com/GMFP1FK.png" width=100 height=100/> | <img src="https://i.imgur.com/wtHJtfD.jpeg" width=100 height=100/> | <img src="https://i.imgur.com/wXzG6SX.png" width=100 height=100/>|
 | [@Minju9187](https://github.com/Minju9187)                             | [@kimnamheeee](https://github.com/kimnamheeee)                    | [@adkm12](https://github.com/adkm12)                               | [@alsgud8311](https://github.com/alsgud8311)                          |
 
-### 🔗 Links
-
-### Architecture
-<img width="500" alt="스크린샷 2024-12-01 오전 2 45 33" src="https://github.com/user-attachments/assets/607c3550-37b7-4935-a4e4-60a6a5613de1">
-
-

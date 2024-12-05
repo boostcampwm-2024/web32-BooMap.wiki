@@ -16,12 +16,12 @@
 - ↔️ [사이드바 드래그로 사이즈 조절하기](https://luxurious-share-af6.notion.site/526ef2f7e76c4a67bb7f40a8452104bb?pvs=4)
 - 🔐 [권한 관리와 전역 상태 슬라이스 패턴화](https://luxurious-share-af6.notion.site/14e7725fa9ac80eba893d0986a81e605?pvs=4)
 
-### 기술적 고민들🤔
+### 기술적 고민들 🤔
 - [🤔유저가 그리는 캔버스 데이터의 저장 시점에 대한 고민](https://luxurious-share-af6.notion.site/1337725fa9ac819ebc7ecac6b0b6e66a?pvs=4)
 - [🤔클라우드 아키텍처에 대한 고민](https://luxurious-share-af6.notion.site/0fdbf4395f344508a1f90fab3cdb3a2d?pvs=4)
 - [🤔계층 데이터 구조를 DB에 어떻게 저장할까?](https://luxurious-share-af6.notion.site/DB-13bbf0cde7d741ea825c19cff4dd6687?pvs=4)
 
-### 🚨트러블슈팅
+### 🚨 트러블슈팅
 - ⚙️ [타입스크립트 빌드에러](https://luxurious-share-af6.notion.site/9fd89710fbe147ce83b22adcadd462da?pvs=4)
 - 🌐 [빌드된 파일에서 404가 뜬다...?!](https://luxurious-share-af6.notion.site/404-cb75047ad36644eba2e52dcf89525e55?pvs=4)
 - 🔍 [overflow-scroll의 인식 오류](https://luxurious-share-af6.notion.site/overflow-scroll-7b3aac837a1049989ab9d95ec7c71ea1?pvs=4)
@@ -37,5 +37,8 @@
 - ✂️ [tiptap 드래그한 요소가 취소되지 않는 현상](https://luxurious-share-af6.notion.site/tiptap-a7a4818fb7be413eab03b9493000429b?pvs=4)
 - 🕒 [대시보드야 좀 늦게 나와](https://luxurious-share-af6.notion.site/14e7725fa9ac8070aff8cd82157ca616?pvs=4)
 
-### 회의록
+### 💾 기타 아카이브
+- 📄 [Figma](https://www.figma.com/design/INWr8TnEOtAcwV7qahNmT3/Boomap?node-id=0-1&node-type=canvas&t=2QxAHKOIlvAqiRTH-0)
 - 📄 [6주간의 회의록](https://luxurious-share-af6.notion.site/1337725fa9ac80709774ce580b1c6549?pvs=74)
+- 📄 [데일리 스크럼](https://luxurious-share-af6.notion.site/1337725fa9ac80ba8e22f26ac8073223)
+- 📄 [그룹 회고](https://luxurious-share-af6.notion.site/1337725fa9ac8082945ddc51ef5acc24)

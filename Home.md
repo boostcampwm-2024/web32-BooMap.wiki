@@ -55,6 +55,11 @@ Boomap을 통해서
 
 팀의 기술적 도전과 그 과정에서 발생한 트러블 슈팅 과정을 소개합니다.
 
+<br>
+
+
+### 라이브러리 선정 및 설계
+
 |  | keyword |
 | --- | --- |
 | [👨‍🎨 canvas를 사용한 이유](https://luxurious-share-af6.notion.site/1337725fa9ac8066826de63fa2eadf26?p=1337725fa9ac81e59f5ec6dd67b35c39&pm=s) | **`FE` `canvas`** |
@@ -66,6 +71,19 @@ Boomap을 통해서
 | 🗂️ 계층 데이터 구조를 DB에 저장하는 방법 | **`BE`** **`아키텍처`** |
 
 <br>
+
+### canvas 기반 저작도구 구현
+
+
+  | keyword
+-- | --
+[🎨 canvas의 요소들을 겹치지 않게 생성하기](https://luxurious-share-af6.notion.site/782eba067f814852a11208f249996cdf) | **`FE` `좌표계산` `각도`**
+[🧩 canvas의 요소들이 서로를 피해가게 만들기](https://luxurious-share-af6.notion.site/13a7725fa9ac80e8b96af725dbf70ba0) | **`FE` `collision detection`**
+[⚡ canvas 충돌방지 로직 최적화 도전기](https://luxurious-share-af6.notion.site/13d7725fa9ac800798f5f44af7c4939f) | **`FE` `최적화` `throttling` `WebWorker` `requesetAnimationFrame`**
+[🎯 마인드맵의 원을 따라가는 선 그리기](https://luxurious-share-af6.notion.site/1377725fa9ac80b1af7fe19ee08a1110) | **`FE` `좌표계산` `벡터`**
+[⏪ undo와 redo 기능 구현하기](https://luxurious-share-af6.notion.site/canvas-Ctrl-z-1cf4b1e309814aea859ea9b27e3ec82b) | **`FE` `단축키` `historyState`**
+
+
 
 ---
 

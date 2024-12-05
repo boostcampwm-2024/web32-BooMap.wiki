@@ -64,8 +64,7 @@ Boomap을 통해서
 | --- | --- |
 | [👨‍🎨 canvas를 사용한 이유](https://luxurious-share-af6.notion.site/1337725fa9ac8066826de63fa2eadf26?p=1337725fa9ac81e59f5ec6dd67b35c39&pm=s) | **`FE` `canvas`** |
 | [🖌️ konva-react를 선정한 이유](https://luxurious-share-af6.notion.site/1337725fa9ac80709774ce580b1c6549?p=90c601bc26fa42549c73c52db633421d&pm=s) | **`FE`** **`canvas`** |
-| 🌐 socket.io를 선정한 이유 | **`FE`** **`BE`** **`실시간`** |
-| 🔄 소켓 - api 서버를 분리한 이유 | **`BE` `아키텍처`** |
+| [🌐 socket.io를 선정한 이유](https://luxurious-share-af6.notion.site/1337725fa9ac8164b161e44fb4448f60) | **`FE`** **`BE`** **`실시간`** |
 | [🚀 사이트를 배포하는 방법](https://luxurious-share-af6.notion.site/0fdbf4395f344508a1f90fab3cdb3a2d) | **`BE`** **`아키텍처`** |
 | [🧩 canvas 데이터 구조 설계](https://luxurious-share-af6.notion.site/11-05-ed138e2e603c40a2bd6bb614412ce389) | **`FE`** **`BE`** **`canvas`** |
 | [🗂️ 계층 데이터 구조를 DB에 저장하는 방법](https://luxurious-share-af6.notion.site/DB-13bbf0cde7d741ea825c19cff4dd6687) | **`BE`** **`아키텍처`** |
@@ -95,7 +94,7 @@ Boomap을 통해서
 [⚠️ 소켓 에러 처리를 통한 사용자 경험 개선하기](https://luxurious-share-af6.notion.site/9b341889c275469e82447528a6b480a1) | **`FE` `에러 핸들링`**
 
 
-<!-- notionvc: afb3a777-e71c-4371-b7c4-101122c4dc5b -->
+<br>
 
 
 ---
